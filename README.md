@@ -10,11 +10,10 @@ Dokumentasi ini berisi perancangan arsitektur basis data relasional (*Entity Rel
 Sistem ini dibangun dalam arsitektur **dua aplikasi web terpisah** yang terhubung secara *real-time* ke satu basis data bersama:
 
 1. **Web 1 — Architect Portal (Dokumentasi ERD, Kamus Data & SQL):**  
-   `https://[username-anda].github.io/[nama-repo]/?app=architect`
+   `https://[fahmiexyz-netizen].github.io/[motocare-erd-system]/?app=architect`
 2. **Web 2 — Cloud POS & Workshop Live System (Aplikasi Kasir & Operasional Bengkel):**  
-   `https://[username-anda].github.io/[nama-repo]/?app=operasional`
+   `https://[fahmiexyz-netizen].github.io/[motocare-erd-system]/?app=operasional`
 
-*(Ganti `[username-anda]` dan `[nama-repo]` dengan URL GitHub Pages Anda)*
 
 ---
 
